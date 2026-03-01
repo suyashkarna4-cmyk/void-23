@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Cafe 420 — Bold, premium coffee experience. Fuel the fire with our artisan espresso, cold brew, and handcrafted desserts." />
+    <meta name="keywords" content="Cafe 420, coffee, espresso, cold brew, premium café, artisan coffee" />
+    <meta name="author" content="Cafe 420" />
+    <title>CAFE 420 — Fuel the Fire</title>
+
+    <!-- Google Fonts — Outfit (bold modern sans-serif) + Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Phosphor Icons -->
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/bold/style.css" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ═══════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════ -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon">☕</span>
+                <span class="logo-text">CAFE <span class="logo-accent">420</span></span>
+            </a>
+
+            <ul id="nav-menu" class="nav-menu">
+                <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#menu" class="nav-link" data-section="menu">Menu</a></li>
+                <li><a href="#gallery" class="nav-link" data-section="gallery">Gallery</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+
+            <a href="#menu" class="nav-cta">Order Now</a>
+
+            <!-- Mobile hamburger -->
+            <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════ -->
+    <section id="hero" class="hero">
+        <div class="hero-bg-overlay"></div>
+
+        <!-- Animated coffee steam particles -->
+        <div class="steam-container" id="steam-container"></div>
+
+        <div class="hero-content">
+            <p class="hero-subtitle reveal-text">EST. 2024 · ARTISAN COFFEE</p>
+            <h1 class="hero-title">
+                <span class="title-line reveal-text" data-delay="200">CAFE</span>
+                <span class="title-line title-accent reveal-text" data-delay="400">420</span>
+            </h1>
+            <p class="hero-tagline reveal-text" data-delay="600">Fuel the Fire.</p>
+            <div class="hero-actions reveal-text" data-delay="800">
+                <a href="#menu" class="btn btn-primary" id="hero-cta">
+                    <span>Order Now</span>
+                    <i class="ph ph-arrow-right"></i>
+                </a>
+                <a href="#about" class="btn btn-outline">
+                    <span>Our Story</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator reveal-text" data-delay="1200">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       ABOUT SECTION
+  ═══════════════════════════════════════════ -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-tag scroll-reveal">WHO WE ARE</span>
+                    <h2 class="section-title scroll-reveal">We Don't Brew Coffee.<br /><span class="text-accent">We
+                            Forge It.</span></h2>
+                    <p class="about-text scroll-reveal">
+                        Cafe 420 isn't your cozy corner coffee shop. We're the reckoning. Born from fire-roasted beans
+                        and an obsession for intensity, every cup we serve is a statement — bold, unapologetic, and
+                        utterly relentless.
+                    </p>
+                    <p class="about-text scroll-reveal">
+                        Our baristas don't just make drinks — they craft weapons of flavor. Every shot of espresso is
+                        pulled with surgical precision. Every cold brew is steeped to lethal perfection. This isn't
+                        coffee. This is fuel.
+                    </p>
+                    <div class="about-stats scroll-reveal">
+                        <div class="stat">
+                            <span class="stat-number" data-count="12">0</span><span class="stat-suffix">K+</span>
+                            <span class="stat-label">Cups Served</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="7">0</span>
+                            <span class="stat-label">Bean Origins</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="100">0</span><span class="stat-suffix">%</span>
+                            <span class="stat-label">Ruthless Quality</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual scroll-reveal">
+                    <div class="about-image-wrapper">
+                        <img src="images/gallery-barista.png" alt="Barista crafting premium coffee at Cafe 420"
+                            loading="lazy" />
+                        <div class="about-image-accent"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       MENU SECTION
+  ═══════════════════════════════════════════ -->
+    <section id="menu" class="menu section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag scroll-reveal">THE ARSENAL</span>
+                <h2 class="section-title scroll-reveal">Choose Your <span class="text-accent">Weapon</span></h2>
+                <p class="section-desc scroll-reveal">Every item on our menu is crafted with precision and served with
+                    attitude.</p>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Card 1: Classic Coffee -->
+                <div class="menu-card scroll-reveal" id="menu-coffee">
+                    <div class="menu-card-image">
+                        <img src="images/coffee.png" alt="Artisan latte art coffee" loading="lazy" />
+                        <div class="menu-card-badge">Popular</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Classic Latte</h3>
+                        <p class="menu-card-desc">Silky steamed milk meets our ruthlessly bold espresso. A smooth
+                            operator with a savage core.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-price">$5.50</span>
+                            <button class="menu-add-btn" aria-label="Add to order">
+                                <i class="ph-bold ph-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Espresso -->
+                <div class="menu-card scroll-reveal" id="menu-espresso">
+                    <div class="menu-card-image">
+                        <img src="images/espresso.png" alt="Premium espresso shot" loading="lazy" />
+                        <div class="menu-card-badge hot">Intense</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Double Espresso</h3>
+                        <p class="menu-card-desc">Two shots of liquid fury. No sugar, no mercy. For those who demand
+                            pure, uncut caffeine power.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-price">$4.00</span>
+                            <button class="menu-add-btn" aria-label="Add to order">
+                                <i class="ph-bold ph-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Cold Brew -->
+                <div class="menu-card scroll-reveal" id="menu-coldbrew">
+                    <div class="menu-card-image">
+                        <img src="images/coldbrew.png" alt="Premium cold brew iced coffee" loading="lazy" />
+                        <div class="menu-card-badge cold">Chilled</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Cold Brew Fury</h3>
+                        <p class="menu-card-desc">24 hours of cold extraction. Dark, dangerous, and devastatingly
+                            smooth. Ice cold domination.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-price">$6.00</span>
+                            <button class="menu-add-btn" aria-label="Add to order">
+                                <i class="ph-bold ph-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Dessert -->
+                <div class="menu-card scroll-reveal" id="menu-desserts">
+                    <div class="menu-card-image">
+                        <img src="images/dessert.png" alt="Premium chocolate dessert" loading="lazy" />
+                        <div class="menu-card-badge sweet">Decadent</div>
+                    </div>
+                    <div class="menu-card-body">
+                        <h3 class="menu-card-title">Dark Velvet Cake</h3>
+                        <p class="menu-card-desc">Triple-layered chocolate warfare. Rich, dense, and absolutely
+                            unapologetic. Dessert with an edge.</p>
+                        <div class="menu-card-footer">
+                            <span class="menu-price">$8.50</span>
+                            <button class="menu-add-btn" aria-label="Add to order">
+                                <i class="ph-bold ph-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       GALLERY SECTION
+  ═══════════════════════════════════════════ -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag scroll-reveal">THE EXPERIENCE</span>
+                <h2 class="section-title scroll-reveal">Inside the <span class="text-accent">Fortress</span></h2>
+                <p class="section-desc scroll-reveal">Every corner. Every cup. Every moment — designed to dominate your
+                    senses.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-item-tall scroll-reveal" id="gallery-1">
+                    <img src="images/gallery-interior.png" alt="Cafe 420 moody interior" loading="lazy" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-label">The Space</span>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal" id="gallery-2">
+                    <img src="images/gallery-barista.png" alt="Barista crafting latte art" loading="lazy" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-label">The Craft</span>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal" id="gallery-3">
+                    <img src="images/gallery-roasting.png" alt="Coffee roasting process" loading="lazy" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-label">The Roast</span>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-wide scroll-reveal" id="gallery-4">
+                    <img src="images/gallery-flatlay.png" alt="Coffee drinks flat lay" loading="lazy" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-label">The Lineup</span>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal" id="gallery-5">
+                    <img src="images/gallery-pastries.png" alt="Premium pastry display" loading="lazy" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-label">The Goods</span>
+                    </div>
+                </div>
+                <div class="gallery-item scroll-reveal" id="gallery-6">
+                    <img src="images/gallery-grinding.png" alt="Coffee grinding close-up" loading="lazy" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-label">The Grind</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       CONTACT SECTION
+  ═══════════════════════════════════════════ -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag scroll-reveal">GET IN TOUCH</span>
+                    <h2 class="section-title scroll-reveal">Ready to <span class="text-accent">Ignite?</span></h2>
+                    <p class="contact-text scroll-reveal">Walk in, or reach out. Either way, prepare for the boldest
+                        coffee experience of your life.</p>
+
+                    <div class="contact-details scroll-reveal">
+                        <div class="contact-detail">
+                            <div class="contact-icon"><i class="ph-bold ph-map-pin"></i></div>
+                            <div>
+                                <strong>Location</strong>
+                                <p>420 Ember Street, Downtown</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <div class="contact-icon"><i class="ph-bold ph-phone"></i></div>
+                            <div>
+                                <strong>Phone</strong>
+                                <p>+1 (420) 867-5309</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <div class="contact-icon"><i class="ph-bold ph-clock"></i></div>
+                            <div>
+                                <strong>Hours</strong>
+                                <p>Mon – Sun: 6 AM – 10 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper scroll-reveal">
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <input type="text" id="form-name" name="name" required autocomplete="name"
+                                placeholder=" " />
+                            <label for="form-name">Your Name</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="form-email" name="email" required autocomplete="email"
+                                placeholder=" " />
+                            <label for="form-email">Your Email</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="form-message" name="message" rows="4" required placeholder=" "></textarea>
+                            <label for="form-message">Your Message</label>
+                            <div class="form-line"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit" id="form-submit">
+                            <span>Send Message</span>
+                            <i class="ph ph-paper-plane-tilt"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo footer-logo">
+                        <span class="logo-icon">☕</span>
+                        <span class="logo-text">CAFE <span class="logo-accent">420</span></span>
+                    </a>
+                    <p class="footer-desc">Bold coffee. Bold attitude. No compromises. Fuel the fire every single day.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-social">
+                    <h4>Follow the Fire</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="Instagram" id="social-instagram">
+                            <i class="ph-bold ph-instagram-logo"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Twitter / X" id="social-twitter">
+                            <i class="ph-bold ph-x-logo"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Facebook" id="social-facebook">
+                            <i class="ph-bold ph-facebook-logo"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="TikTok" id="social-tiktok">
+                            <i class="ph-bold ph-tiktok-logo"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Cafe 420. All rights reserved. <span class="footer-tagline">Fuel the Fire.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
